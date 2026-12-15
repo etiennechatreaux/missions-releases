@@ -5,20 +5,20 @@
     <description>Mises à jour de Missions</description>
     <language>fr</language>
     <item>
-      <title>2026.09.08 · 9c44be8</title>
-      <pubDate>Tue, 08 Sep 2026 13:07:36 +0200</pubDate>
-      <sparkle:version>202609081304</sparkle:version>
-      <sparkle:shortVersionString>2026.09.08 · 9c44be8</sparkle:shortVersionString>
+      <title>v0.2.0 · 7bdb6a8</title>
+      <pubDate>Tue, 15 Dec 2026 10:26:06 +0000</pubDate>
+      <sparkle:version>20261215101605</sparkle:version>
+      <sparkle:shortVersionString>0.2.0</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
       <description><![CDATA[
       <ul>
-        <li>La synchronisation Notion se connecte maintenant à ta propre base : Missions lit ses colonnes et te propose la correspondance</li>
-        <li>Chaque routine a son heure, à la place des créneaux — et l'app suit le changement d'heure</li>
-        <li>Les fenêtres de réglages et de focus s'ouvrent à l'endroit où tu les as laissées</li>
-        <li>L'ordre de la liste des réglages ne bouge plus pendant qu'on édite une ligne</li>
+        <li>Ajoutez un brief dès la création d’une mission. Enregistrez-le avec ⌘ Entrée ou passez directement en Focus avec ⌘ ⇧ Entrée.</li>
+        <li>Gardez le brief, les étapes et les liens sous les yeux en Focus. Réduisez la fenêtre en mini-panneau flottant et notez où reprendre avant une pause.</li>
+        <li>Dictez une mission en maintenant les touches ⌘ et ⌥ de droite sur les Mac compatibles avec la dictée locale en français.</li>
+        <li>Retrouvez jusqu’à trois priorités dans Aujourd’hui et décomposez en étapes les missions souvent reportées.</li>
       </ul>
       ]]></description>
-      <enclosure url="https://github.com/etiennechatreaux/missions-releases/releases/download/202609081304/Missions-202609081304.dmg" type="application/octet-stream" sparkle:edSignature="xudIcxX3B14MOg2yZvYH6voNOaGMbbhm92JJMvPJ1WX0UnOU/JeWdEPADCwGd+gTDvflGOhezUyn6DkGaKXHBQ==" length="4355105" />
+      <enclosure url="https://github.com/etiennechatreaux/missions-releases/releases/download/20261215101605/Missions-20261215101605.dmg" type="application/octet-stream" sparkle:edSignature="K5mGBRgIYz090U60VQp3y3Er93Pa39TzCemYO6PvEIp9MZtc2BmTKfU2N0eA1E2KHxI9FvFE1Z2xwHqaKxuKBw==" length="12243547" />
     </item>
   </channel>
 </rss>
