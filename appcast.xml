@@ -5,20 +5,20 @@
     <description>Mises à jour de Missions</description>
     <language>fr</language>
     <item>
-      <title>v0.2.0 · 7bdb6a8</title>
-      <pubDate>Tue, 15 Dec 2026 10:26:06 +0000</pubDate>
-      <sparkle:version>20261215101605</sparkle:version>
-      <sparkle:shortVersionString>0.2.0</sparkle:shortVersionString>
+      <title>v0.3.0 · f1351d9</title>
+      <pubDate>Tue, 15 Dec 2026 23:20:43 +0000</pubDate>
+      <sparkle:version>20261215231635</sparkle:version>
+      <sparkle:shortVersionString>0.3.0</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
       <description><![CDATA[
       <ul>
-        <li>Ajoutez un brief dès la création d’une mission. Enregistrez-le avec ⌘ Entrée ou passez directement en Focus avec ⌘ ⇧ Entrée.</li>
-        <li>Gardez le brief, les étapes et les liens sous les yeux en Focus. Réduisez la fenêtre en mini-panneau flottant et notez où reprendre avant une pause.</li>
-        <li>Dictez une mission en maintenant les touches ⌘ et ⌥ de droite sur les Mac compatibles avec la dictée locale en français.</li>
-        <li>Retrouvez jusqu’à trois priorités dans Aujourd’hui et décomposez en étapes les missions souvent reportées.</li>
+        <li>Ouvrez le Cockpit sur Mac ou iPhone et retrouvez « À valider » même lorsque la synchronisation est indisponible.</li>
+        <li>Consultez « Sources et mémoire » pour connecter et diagnostiquer Granola, Gmail et Beeper avec un serveur compatible.</li>
+        <li>Choisissez l’espace des échanges privés dans « À classer » avant de les rendre accessibles à la recherche.</li>
+        <li>En cas de déconnexion, les propositions restent visibles en lecture seule jusqu’à leur prochaine vérification.</li>
       </ul>
       ]]></description>
-      <enclosure url="https://github.com/etiennechatreaux/missions-releases/releases/download/20261215101605/Missions-20261215101605.dmg" type="application/octet-stream" sparkle:edSignature="K5mGBRgIYz090U60VQp3y3Er93Pa39TzCemYO6PvEIp9MZtc2BmTKfU2N0eA1E2KHxI9FvFE1Z2xwHqaKxuKBw==" length="12243547" />
+      <enclosure url="https://github.com/etiennechatreaux/missions-releases/releases/download/20261215231635/Missions-20261215231635.dmg" type="application/octet-stream" sparkle:edSignature="VWztr/1oOOwlegtICaFSm/qkKZQwwM6g0LHrLkVF93i2dacfXcxqFTz1i67+fZyHY3z6pTrd6e5T0xkmL2mRCg==" length="12365913" />
     </item>
   </channel>
 </rss>
