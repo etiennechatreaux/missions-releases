@@ -5,20 +5,20 @@
     <description>Mises à jour de Missions</description>
     <language>fr</language>
     <item>
-      <title>v0.3.0 · f1351d9</title>
-      <pubDate>Tue, 15 Dec 2026 23:20:43 +0000</pubDate>
-      <sparkle:version>20261215231635</sparkle:version>
-      <sparkle:shortVersionString>0.3.0</sparkle:shortVersionString>
+      <title>v0.5.0 · 859a9be</title>
+      <pubDate>Sat, 19 Dec 2026 15:34:23 +0000</pubDate>
+      <sparkle:version>20261219152822</sparkle:version>
+      <sparkle:shortVersionString>0.5.0</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
       <description><![CDATA[
       <ul>
-        <li>Ouvrez le Cockpit sur Mac ou iPhone et retrouvez « À valider » même lorsque la synchronisation est indisponible.</li>
-        <li>Consultez « Sources et mémoire » pour connecter et diagnostiquer Granola, Gmail et Beeper avec un serveur compatible.</li>
-        <li>Choisissez l’espace des échanges privés dans « À classer » avant de les rendre accessibles à la recherche.</li>
-        <li>En cas de déconnexion, les propositions restent visibles en lecture seule jusqu’à leur prochaine vérification.</li>
+        <li>Consultez les captures de preuve sous chaque lien quand l’agent en fournit une.</li>
+        <li>Retrouvez le résultat d’une mission en quelques puces avant de la valider.</li>
+        <li>Cliquez sur le titre d’une mission pour la modifier dans une fenêtre compacte.</li>
+        <li>Lancez Codex ou Claude dans T3 Code directement depuis une mission.</li>
       </ul>
       ]]></description>
-      <enclosure url="https://github.com/etiennechatreaux/missions-releases/releases/download/20261215231635/Missions-20261215231635.dmg" type="application/octet-stream" sparkle:edSignature="VWztr/1oOOwlegtICaFSm/qkKZQwwM6g0LHrLkVF93i2dacfXcxqFTz1i67+fZyHY3z6pTrd6e5T0xkmL2mRCg==" length="12365913" />
+      <enclosure url="https://github.com/etiennechatreaux/missions-releases/releases/download/20261219152822/Missions-20261219152822.dmg" type="application/octet-stream" sparkle:edSignature="eaMgtFEa8estMG7+Ikq/gwB9kHt26JKtDX76n06avZjKsINjXAd4M7QzFk8DNRAnntB6vFPj1M8ETdrhQY7xBA==" length="12529195" />
     </item>
   </channel>
 </rss>
